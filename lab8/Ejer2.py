@@ -1,11 +1,3 @@
-import os
-
-# Configuracion grafica para Ubuntu en VirtualBox.
-os.environ["QT_QPA_PLATFORMTHEME"] = "generic"
-os.environ["QT_STYLE_OVERRIDE"] = "Fusion"
-os.environ["LIBGL_ALWAYS_SOFTWARE"] = "true"
-os.environ["GALLIUM_DRIVER"] = "llvmpipe"
-
 import cv2
 
 
